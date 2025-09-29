@@ -1,0 +1,20 @@
+.office{
+    color: brown;
+    background-color:#eee;
+    margin:10px 500px;
+}
+.printer {
+    color: cornflowerblue;
+    background-color:#eee;
+    margin:3px 400px;
+}
+.copy {
+    color: #555;
+    background-color: #eee;
+    margin:3px 400px;
+}
+.stationary {
+    color: blue;
+    background-color: #eee;
+    margin: 3px 400px;
+}
